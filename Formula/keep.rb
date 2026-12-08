@@ -5,13 +5,13 @@
 class Keep < Formula
   desc "Policy engine for AI agent tool calls"
   homepage "https://majorcontext.com/keep"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/majorcontext/keep/releases/download/v0.7.0/keep_0.7.0_darwin_amd64.tar.gz"
-      sha256 "5a063b0f16d6858616a97acebf59b99019c8ba6a0f7b5b1605e3c60edd224db4"
+      url "https://github.com/majorcontext/keep/releases/download/v0.7.1/keep_0.7.1_darwin_amd64.tar.gz"
+      sha256 "7895ecdd94649e53f2cbe1d176f8110505411068754e9f4f8211bc6c125bb06b"
 
       define_method(:install) do
         bin.install "keep"
@@ -20,8 +20,8 @@ class Keep < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/majorcontext/keep/releases/download/v0.7.0/keep_0.7.0_darwin_arm64.tar.gz"
-      sha256 "6ab23046b49912fb243b52969cd94734b7c55045d90ca075acdba83a50256737"
+      url "https://github.com/majorcontext/keep/releases/download/v0.7.1/keep_0.7.1_darwin_arm64.tar.gz"
+      sha256 "ba21504fe7532e9728a4194dbe6ec577ddd0425743871960bc5e684040cdc054"
 
       define_method(:install) do
         bin.install "keep"
@@ -33,8 +33,8 @@ class Keep < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/majorcontext/keep/releases/download/v0.7.0/keep_0.7.0_linux_amd64.tar.gz"
-      sha256 "59d2039fd8abd8bf03e9b41bcf38dcbcbc08dbf545acaf833ab3718188904a0e"
+      url "https://github.com/majorcontext/keep/releases/download/v0.7.1/keep_0.7.1_linux_amd64.tar.gz"
+      sha256 "e4f8ba01c2bc5b8479285437d9114907a7bf728d1738e1be2277258f6ca966ac"
       define_method(:install) do
         bin.install "keep"
         bin.install "keep-mcp-relay"
@@ -42,8 +42,8 @@ class Keep < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/majorcontext/keep/releases/download/v0.7.0/keep_0.7.0_linux_arm64.tar.gz"
-      sha256 "381b26be693dbc563a4c25b185d6b678d088e4e4a908d0f6786bb1aa479645a5"
+      url "https://github.com/majorcontext/keep/releases/download/v0.7.1/keep_0.7.1_linux_arm64.tar.gz"
+      sha256 "0695dceded08feb5793a0e3fc633be78b187f8975d7c8cf1706b2331ca5a52c7"
       define_method(:install) do
         bin.install "keep"
         bin.install "keep-mcp-relay"
