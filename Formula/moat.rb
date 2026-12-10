@@ -5,21 +5,21 @@
 class Moat < Formula
   desc "Run AI agents in isolated containers with credential injection and full observability"
   homepage "https://majorcontext.com/moat"
-  version "0.11.0"
+  version "0.11.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/majorcontext/moat/releases/download/v0.11.0/moat_0.11.0_darwin_amd64.tar.gz"
-      sha256 "b05d4d680ea1bee15e2afa7282e1818fef7bb199e25a9ae2de4f23a24e39bfef"
+      url "https://github.com/majorcontext/moat/releases/download/v0.11.1/moat_0.11.1_darwin_amd64.tar.gz"
+      sha256 "dc1eaac5b525bf55312ff61adacc7ae2b98dcc2f8ce4011405e8401c33eef76d"
 
       define_method(:install) do
         bin.install "moat"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/majorcontext/moat/releases/download/v0.11.0/moat_0.11.0_darwin_arm64.tar.gz"
-      sha256 "66ed31eb1c022be17dcf529da6847ea48c2cd2eb6a6a42e28732396fddc54d8f"
+      url "https://github.com/majorcontext/moat/releases/download/v0.11.1/moat_0.11.1_darwin_arm64.tar.gz"
+      sha256 "dbb57c57d3a064314378e5dab9d01778fa2497b8ae8f765d209bcc606e1a969e"
 
       define_method(:install) do
         bin.install "moat"
@@ -29,15 +29,15 @@ class Moat < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/majorcontext/moat/releases/download/v0.11.0/moat_0.11.0_linux_amd64.tar.gz"
-      sha256 "932d234d85c6d2edcae6cf6b2c2168bbbb94f1aef347df384238e2eb8f4b1579"
+      url "https://github.com/majorcontext/moat/releases/download/v0.11.1/moat_0.11.1_linux_amd64.tar.gz"
+      sha256 "edb7121b0a069c613d6b8de545d0332529e8940eef4845281906ad0d2867f5b4"
       define_method(:install) do
         bin.install "moat"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/majorcontext/moat/releases/download/v0.11.0/moat_0.11.0_linux_arm64.tar.gz"
-      sha256 "4339b08c0618eb26d20a51316e7895ef95ac0e27535072042422cb6f366df039"
+      url "https://github.com/majorcontext/moat/releases/download/v0.11.1/moat_0.11.1_linux_arm64.tar.gz"
+      sha256 "235c44bb032a99507d50c926490e4f625269e0bb536f9a8b6f7e09cde723deb4"
       define_method(:install) do
         bin.install "moat"
       end
